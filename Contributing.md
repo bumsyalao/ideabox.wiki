@@ -7,7 +7,7 @@ If you find bugs in the application, create a New Issue with additional data, li
 
 #### Contact
 
-If you need clarification on what is not clear, contact me via mail olubunmi.alao@andela.com
+If you need clarification on what is not clear, contact me via mail bumsyalao@gmail.com
 
 Pull requests
 
