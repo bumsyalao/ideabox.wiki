@@ -1,5 +1,5 @@
 
-PostIt welcomes contributions in form of pull requests, as main purpose of open sourcing is to make it better and easier to use.
+Ideabox welcomes contributions in form of pull requests, as main purpose of open sourcing is to make it better and easier to use.
 
 #### Reporting Bugs
 
